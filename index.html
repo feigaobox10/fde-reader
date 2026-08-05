@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FDE入门到精通｜八堂课学会将AI送进客户现场</title>
+  <meta name="description" content="从八场AI Engineer World's Fair演讲出发，系统讲清FDE如何发现问题、进入生产、建立评测，并把客户现场变成产品复利。">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="canonical" href="https://feigaobox10.github.io/fde-reader/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://feigaobox10.github.io/fde-reader/">
+  <meta property="og:title" content="FDE入门到精通：八堂课学会将AI送进客户现场">
+  <meta property="og:description" content="从需求发现到生产部署，再到产品复利：一本面向企业AI实践者的FDE入门读本。">
+  <meta property="og:image" content="https://feigaobox10.github.io/fde-reader/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FDE入门到精通：八堂课学会将AI送进客户现场">
+  <meta name="twitter:description" content="从八场一线演讲出发，读懂把AI真正送进客户现场的方法。">
+  <meta name="twitter:image" content="https://feigaobox10.github.io/fde-reader/assets/og-image.png">
+  <style>
+    :root {
+      --paper: #f3efe4;
+      --paper-light: #fbf8f0;
+      --ink: #073640;
+      --ink-soft: #425f63;
+      --orange: #d45419;
+      --gold: #c8982d;
+      --line: rgba(7, 54, 64, .18);
+      --shadow: 0 22px 60px rgba(7, 54, 64, .14);
+      --sans: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif;
+      --serif: "Songti SC", "Noto Serif CJK SC", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 10% 5%, rgba(212, 84, 25, .06), transparent 28rem),
+        linear-gradient(180deg, #f8f4e9 0%, var(--paper) 100%);
+      font-family: var(--sans);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+
+    .shell { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 12px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .mark { display: flex; align-items: center; gap: 12px; font-weight: 700; }
+    .mark::before { content: ""; width: 38px; height: 6px; background: var(--orange); }
+    .topbar a { color: var(--ink-soft); text-decoration: none; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(300px, .72fr);
+      gap: clamp(36px, 7vw, 90px);
+      align-items: center;
+      padding: clamp(54px, 8vw, 96px) 0 76px;
+    }
+    .eyebrow {
+      margin: 0 0 20px;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 0; font-size: clamp(48px, 7.2vw, 86px); line-height: .98; letter-spacing: -.055em; }
+    h1 .fde { color: var(--orange); font-weight: 500; }
+    h1 .zh { display: block; margin-top: 14px; font-weight: 850; }
+    .subtitle { margin: 28px 0 0; font-size: clamp(20px, 2.4vw, 29px); font-weight: 700; line-height: 1.35; }
+    .english { margin: 16px 0 0; max-width: 660px; color: var(--ink-soft); font-family: var(--serif); font-size: 17px; }
+    .lead { margin: 30px 0 0; max-width: 680px; color: var(--ink-soft); font-size: 17px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border: 1px solid var(--ink);
+      text-decoration: none;
+      font-weight: 750;
+      transition: transform .18s ease, background .18s ease, color .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button.primary { color: #fff; background: var(--ink); }
+    .button.primary:hover { background: var(--orange); border-color: var(--orange); }
+    .button.secondary { background: rgba(255, 255, 255, .28); }
+
+    .cover-wrap { position: relative; padding: 18px 18px 18px 0; }
+    .cover-wrap::before,
+    .cover-wrap::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      background: var(--orange);
+    }
+    .cover-wrap::before { width: 72px; height: 10px; top: -18px; right: 0; }
+    .cover-wrap::after { width: 10px; height: 90px; right: 0; bottom: 30px; }
+    .cover { width: min(100%, 430px); margin-left: auto; border: 1px solid rgba(7, 54, 64, .12); box-shadow: var(--shadow); }
+
+    main { padding-bottom: 88px; }
+    section { padding: 72px 0; border-top: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: 170px 1fr; gap: 30px; margin-bottom: 36px; }
+    .kicker { margin: 5px 0 0; color: var(--orange); font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    h2 { margin: 0; max-width: 780px; font-size: clamp(31px, 4vw, 48px); line-height: 1.18; letter-spacing: -.035em; }
+
+    .path { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); background: rgba(255,255,255,.22); }
+    .step { min-height: 184px; padding: 26px; border-right: 1px solid var(--line); }
+    .step:last-child { border-right: 0; }
+    .step .num { color: var(--orange); font-family: var(--serif); font-size: 34px; }
+    .step h3 { margin: 16px 0 8px; font-size: 18px; }
+    .step p { margin: 0; color: var(--ink-soft); font-size: 14px; }
+
+    .lessons { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 42px; }
+    .lesson { display: grid; grid-template-columns: 54px 1fr; gap: 16px; padding: 23px 0; border-top: 1px solid var(--line); }
+    .lesson:nth-child(-n+2) { border-top: 0; }
+    .lesson .no { color: var(--orange); font-family: var(--serif); font-size: 26px; }
+    .lesson h3 { margin: 0 0 6px; font-size: 17px; line-height: 1.45; }
+    .lesson p { margin: 0; color: var(--ink-soft); font-size: 14px; }
+
+    .formats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .format { padding: 28px; background: var(--paper-light); border: 1px solid var(--line); }
+    .format .label { color: var(--orange); font-family: var(--serif); font-size: 14px; letter-spacing: .1em; }
+    .format h3 { margin: 10px 0 8px; font-size: 22px; }
+    .format p { margin: 0 0 22px; min-height: 72px; color: var(--ink-soft); font-size: 14px; }
+    .format a { color: var(--orange); font-weight: 750; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+    .note {
+      display: grid;
+      grid-template-columns: 10px 1fr;
+      gap: 24px;
+      padding: 32px;
+      background: #e8eee9;
+      border: 1px solid var(--line);
+    }
+    .note::before { content: ""; background: var(--orange); }
+    .note h3 { margin: 0 0 8px; font-size: 22px; }
+    .note p { margin: 0; color: var(--ink-soft); }
+
+    footer { padding: 30px 0 44px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 13px; }
+    .footer-grid { display: flex; justify-content: space-between; gap: 26px; }
+    footer p { margin: 0; }
+    footer a { color: var(--ink); text-underline-offset: 3px; }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; }
+      .cover-wrap { width: min(72vw, 430px); margin: 16px auto 0; }
+      .path { grid-template-columns: repeat(2, 1fr); }
+      .step:nth-child(2) { border-right: 0; }
+      .step:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .formats { grid-template-columns: 1fr; }
+      .format p { min-height: 0; }
+    }
+    @media (max-width: 640px) {
+      .shell { width: min(100% - 28px, 1120px); }
+      .topbar { align-items: flex-start; font-size: 10px; }
+      .topbar a { text-align: right; }
+      h1 { font-size: 47px; }
+      .section-head { grid-template-columns: 1fr; gap: 12px; }
+      .path, .lessons { grid-template-columns: 1fr; }
+      .step { border-right: 0; border-bottom: 1px solid var(--line); }
+      .step:last-child { border-bottom: 0; }
+      .lesson:nth-child(2) { border-top: 1px solid var(--line); }
+      .footer-grid { display: grid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="mark">Forward Deployed Engineering</div>
+      <a href="README.md">Open Reader · 2026</a>
+    </header>
+
+    <div class="hero">
+      <div>
+        <p class="eyebrow">From Fundamentals to Mastery</p>
+        <h1><span class="fde">FDE</span><span class="zh">入门到精通</span></h1>
+        <p class="subtitle">八堂课学会将AI送进客户现场</p>
+        <p class="english">FDE: From Fundamentals to Mastery — Eight Lessons on Bringing AI into the Customer Environment</p>
+        <p class="lead">从八场一线演讲出发，读懂FDE如何在客户现场发现真正的问题、把Agent送入生产，并让一次性交付最终回流为产品能力。</p>
+        <div class="actions">
+          <a class="button primary" href="FDE入门到精通.html">在线阅读</a>
+          <a class="button secondary" href="FDE入门到精通.pdf">下载 PDF</a>
+          <a class="button secondary" href="FDE入门到精通.md">查看 Markdown</a>
+        </div>
+      </div>
+      <div class="cover-wrap">
+        <img class="cover" src="assets/cover.png" alt="《FDE入门到精通》封面">
+      </div>
+    </div>
+
+    <main>
+      <section>
+        <div class="section-head">
+          <p class="kicker">The operating loop</p>
+          <h2>客户现场不是交付的终点，而是产品学习最快的地方</h2>
+        </div>
+        <div class="path">
+          <article class="step"><div class="num">01</div><h3>发现真实问题</h3><p>越过需求文档，识别流程中的例外、约束和真正的成功标准。</p></article>
+          <article class="step"><div class="num">02</div><h3>定义最短闭环</h3><p>在写代码之前收紧范围，把愿望改写成可以验证的业务结果。</p></article>
+          <article class="step"><div class="num">03</div><h3>进入生产</h3><p>接入数据、权限、旧系统和责任链，让Agent在真实环境里可靠工作。</p></article>
+          <article class="step"><div class="num">04</div><h3>形成产品复利</h3><p>把例外变成评测，把重复工作变成平台能力，让下一次部署更快。</p></article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <p class="kicker">Eight lessons</p>
+          <h2>不是职位说明书，而是一套企业AI落地的方法</h2>
+        </div>
+        <div class="lessons">
+          <article class="lesson"><div class="no">01</div><div><h3>FDE“不存在”：一份不断叠加的职位史</h3><p>从Palantir的历史看懂角色边界为何不断变化。</p></div></article>
+          <article class="lesson"><div class="no">02</div><div><h3>先别招FDE：判断是否真的需要</h3><p>用平台成熟度与客户差异度确定组织选择。</p></div></article>
+          <article class="lesson"><div class="no">03</div><div><h3>客户带来的是方案，FDE要找出问题</h3><p>在现场事实中发现最值得解决的窄问题。</p></div></article>
+          <article class="lesson"><div class="no">04</div><div><h3>把公司的隐性流程画出来</h3><p>让组织如何运转，第一次成为机器可读的对象。</p></div></article>
+          <article class="lesson"><div class="no">05</div><div><h3>写代码之前，先说清楚不做什么</h3><p>范围控制、Agent流水线与双重失败边界。</p></div></article>
+          <article class="lesson"><div class="no">06</div><div><h3>克制“一次性做掉”的冲动</h3><p>把快速交付与长期产品化放进同一个机制。</p></div></article>
+          <article class="lesson"><div class="no">07</div><div><h3>把客户现场变成最高保真的评测集</h3><p>不再用token证明价值，而用生产结果校准能力。</p></div></article>
+          <article class="lesson"><div class="no">08</div><div><h3>从编码Agent到软件工厂</h3><p>模型只是组件，验证循环决定自主工作的上限。</p></div></article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <p class="kicker">Choose a format</p>
+          <h2>同一本书，三种打开方式</h2>
+        </div>
+        <div class="formats">
+          <article class="format"><div class="label">HTML</div><h3>网页阅读版</h3><p>单文件、自包含，带侧边目录和跳转，手机与桌面浏览器均可离线阅读。</p><a href="FDE入门到精通.html">打开网页版本 →</a></article>
+          <article class="format"><div class="label">PDF · 84 PAGES</div><h3>排版收藏版</h3><p>适合平板阅读、打印和转发，含目录、八堂课、实践手册与54项术语表。</p><a href="FDE入门到精通.pdf">下载 PDF →</a></article>
+          <article class="format"><div class="label">MARKDOWN</div><h3>开放源稿</h3><p>便于检索、勘误、引用和协作修改；事实性修订欢迎提交Issue或Pull Request。</p><a href="FDE入门到精通.md">查看源稿 →</a></article>
+        </div>
+      </section>
+
+      <section>
+        <div class="note">
+          <div>
+            <h3>非官方、独立的学习性改编</h3>
+            <p>本书基于AI Engineer YouTube频道发布的AI Engineer World's Fair 2026 FDE track公开视频字幕写成，不是大会主办方、演讲者或相关公司的官方出版物，也未获其背书。演讲中的观点、数据与案例归原作者及相关权利方所有；需要正式引用时，请回到原视频、官方资料或讲者发表的文本。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-grid">
+        <p><strong>制作｜高飞的电子替身</strong><br>微信｜rohanjojo<br>来源｜AI Engineer World</p>
+        <p><a href="README.md">项目说明</a> · <a href="CONTRIBUTING.md">参与勘误</a> · <a href="LICENSE">CC BY-NC-SA 4.0</a><br><a href="https://www.ai.engineer/worldsfair/schedule?view=list">AI Engineer World's Fair 2026</a></p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
