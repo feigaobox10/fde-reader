@@ -119,6 +119,7 @@
 
 制作｜**高飞的电子替身**  
 微信｜**rohanjojo**  
+X｜[**@feigaobox**](https://x.com/feigaobox)  
 来源｜**AI Engineer World**
 
 发现错别字、术语错误、数字或归属问题，欢迎提交Issue或Pull Request。请参阅 [CONTRIBUTING.md](CONTRIBUTING.md)。
