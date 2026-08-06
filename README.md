@@ -97,6 +97,12 @@
 
 ## 素材来源与致谢
 
+<p align="center">
+  <a href="https://www.ai.engineer/worldsfair/2026"><img src="assets/ai-engineer-worlds-fair-2026.png" width="260" alt="AI Engineer World's Fair"></a>
+</p>
+
+感谢AI Engineer World's Fair与各位讲者公开分享这些演讲。点击上方标识可访问[大会官网](https://www.ai.engineer/worldsfair/2026)。AI Engineer World's Fair的名称、标识，以及原始演讲、视频与字幕的相关权利归主办方、讲者及各自权利方所有；本项目仅作非官方、非商业的学习性整理与来源识别，不主张对这些第三方材料的权利。
+
 - **主要来源**：AI Engineer World's Fair 2026 的 Forward Deployed Engineering track，共八场演讲；原视频及自动字幕发布于AI Engineer YouTube频道。
 - **活动信息**：[AI Engineer World's Fair 2026官方日程](https://www.ai.engineer/worldsfair/schedule?view=list)。
 - **完整核验来源**：见书中“附录D　资料来源与准确性说明”。
