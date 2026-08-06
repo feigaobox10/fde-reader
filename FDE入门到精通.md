@@ -1714,6 +1714,11 @@ FDE操作系统把英雄式经验变成九道可审阅关口：选择客户、�
 
 本书正文主要改写自 AI Engineer YouTube频道于2026年7月28日发布的八段自动字幕。演讲来自 **AI Engineer World's Fair 2026** 的 Forward Deployed Engineering track。大会官方日程记录活动于2026年6月29日至7月2日在旧金山 Moscone West 举行，相关场次位于 Track 8、Room 2020。
 
+<div class="event-credit">
+  <a class="event-logo" href="https://www.ai.engineer/worldsfair/2026" title="访问 AI Engineer World's Fair 2026 官网"><img src="assets/ai-engineer-worlds-fair-2026.png" alt="AI Engineer World's Fair"></a>
+  <p><strong>内容来源致谢</strong>感谢 AI Engineer World's Fair 与各位讲者公开分享这些演讲。点击标识可访问<a href="https://www.ai.engineer/worldsfair/2026">大会官网</a>。AI Engineer World's Fair 的名称、标识，以及原始演讲、视频与字幕的相关权利归主办方、讲者及各自权利方所有；本项目只作非官方、非商业的学习性整理与来源识别，不主张对这些第三方材料的权利。</p>
+</div>
+
 ### 外部核验资料
 
 - [AI Engineer World's Fair 2026 官方日程](https://www.ai.engineer/worldsfair/schedule?view=list)：大会日期、场次、讲者与职位。

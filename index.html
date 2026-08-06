@@ -149,6 +149,11 @@
     .note::before { content: ""; background: var(--orange); }
     .note h3 { margin: 0 0 8px; font-size: 22px; }
     .note p { margin: 0; color: var(--ink-soft); }
+    .source-credit { display: flex; align-items: center; gap: 22px; margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .source-credit .event-logo { flex: 0 0 210px; display: block; background: #000; }
+    .source-credit img { display: block; width: 210px; max-width: 100%; height: auto; }
+    .source-credit p { font-size: 13px; line-height: 1.7; }
+    .source-credit a { color: var(--ink); text-underline-offset: 3px; }
 
     footer { padding: 30px 0 44px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 13px; }
     .footer-grid { display: flex; justify-content: space-between; gap: 26px; }
@@ -174,6 +179,7 @@
       .step { border-right: 0; border-bottom: 1px solid var(--line); }
       .step:last-child { border-bottom: 0; }
       .lesson:nth-child(2) { border-top: 1px solid var(--line); }
+      .source-credit { align-items: flex-start; flex-direction: column; }
       .footer-grid { display: grid; }
     }
   </style>
@@ -251,6 +257,10 @@
           <div>
             <h3>非官方、独立的学习性改编</h3>
             <p>本书基于AI Engineer YouTube频道发布的AI Engineer World's Fair 2026 FDE track公开视频字幕写成，不是大会主办方、演讲者或相关公司的官方出版物，也未获其背书。演讲中的观点、数据与案例归原作者及相关权利方所有；需要正式引用时，请回到原视频、官方资料或讲者发表的文本。</p>
+            <div class="source-credit">
+              <a class="event-logo" href="https://www.ai.engineer/worldsfair/2026" target="_blank" rel="noreferrer" title="访问 AI Engineer World's Fair 2026 官网"><img src="assets/ai-engineer-worlds-fair-2026.png" width="600" height="300" alt="AI Engineer World's Fair"></a>
+              <p><strong>内容来源致谢</strong><br>感谢AI Engineer World's Fair与各位讲者公开分享这些演讲。点击标识可访问<a href="https://www.ai.engineer/worldsfair/2026" target="_blank" rel="noreferrer">大会官网</a>。相关名称、标识、演讲与视听资料的权利归主办方、讲者及各自权利方所有；本项目仅作非官方、非商业的学习性整理与来源识别。</p>
+            </div>
           </div>
         </div>
       </section>
@@ -259,7 +269,7 @@
     <footer>
       <div class="footer-grid">
         <p><strong>制作｜高飞的电子替身</strong><br>微信｜rohanjojo<br>来源｜AI Engineer World</p>
-        <p><a href="README.md">项目说明</a> · <a href="CONTRIBUTING.md">参与勘误</a> · <a href="LICENSE">CC BY-NC-SA 4.0</a><br><a href="https://www.ai.engineer/worldsfair/schedule?view=list">AI Engineer World's Fair 2026</a></p>
+        <p><a href="README.md">项目说明</a> · <a href="CONTRIBUTING.md">参与勘误</a> · <a href="LICENSE">CC BY-NC-SA 4.0</a><br><a href="https://www.ai.engineer/worldsfair/2026">AI Engineer World's Fair 2026</a></p>
       </div>
     </footer>
   </div>
