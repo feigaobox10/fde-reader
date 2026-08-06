@@ -16,7 +16,7 @@
 
 **在线阅读：<https://feigaobox10.github.io/fde-reader/>**
 
-<img src="assets/cover.png" alt="《FDE入门到精通》封面" width="360">
+<img src="assets/cover.png" alt="《FDE入门到精通》封面" width="280">
 
 </div>
 
