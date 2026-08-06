@@ -1,5 +1,7 @@
 <div align="center">
 
+[中文](README.md) · [English](README_EN.md)
+
 # FDE入门到精通
 
 ### FDE: From Fundamentals to Mastery
@@ -7,16 +9,17 @@
 **八堂课学会将AI送进客户现场**  
 *Eight Lessons on Bringing AI into the Customer Environment*
 
-![Language](https://img.shields.io/badge/language-中文-0b3b44)
+![Language](https://img.shields.io/badge/language-中文%20%7C%20English-0b3b44)
 ![Formats](https://img.shields.io/badge/formats-HTML%20%7C%20PDF%20%7C%20Markdown-d45419)
 ![Pages](https://img.shields.io/badge/PDF-84%20pages-c8982d)
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)
 
-一本改写自 **AI Engineer World's Fair 2026 · Forward Deployed Engineering track** 八场演讲的中文电子书。
+一套改写自 **AI Engineer World's Fair 2026 · Forward Deployed Engineering track** 八场演讲的中英双语电子书。
 
 **在线阅读：<https://feigaobox10.github.io/fde-reader/>**
 
 <img src="assets/cover.png" alt="《FDE入门到精通》封面" width="280">
+<img src="assets/cover-en.png" alt="FDE: From Fundamentals to Mastery cover" width="280">
 
 </div>
 
@@ -29,6 +32,8 @@
 一套演示漂亮的Agent进入客户环境后，会立即撞上现实：数据散落在旧系统里，流程藏在人的习惯中，异常没有被记录，安全团队不愿放行，业务人员也不一定接受新的工作方式。FDE——Forward Deployed Engineer，前向部署工程师——就工作在模型能力与业务结果之间的这道缝隙里。
 
 本书基于AI Engineer YouTube频道发布的八场演讲速记写成。它既保留每位讲者的案例和论证，也补充了Palantir、Foundry、AIP Bootcamp、Sierra、EC2、DevOps、Agent评测等背景知识，让不熟悉企业软件与AI工程的读者也能跟上。
+
+英文版不是把中文正文逐段翻译回英文，而是以中文版的八课结构为编辑蓝图，重新回到原始英文演讲、速记和官方背景资料成文。它删去了只对中文读者必要的解释，保留原演讲的概念边界、案例与语气，面向国际企业AI读者独立成立。
 
 全书不是八篇孤立的演讲摘要，而是一条逐步深入的学习路径：
 
@@ -66,7 +71,12 @@
 | `FDE入门到精通.html` | 自包含网页电子书，带侧边目录，可离线阅读 |
 | `FDE入门到精通.pdf` | 84页排版版，适合阅读、打印与分享 |
 | `FDE入门到精通.md` | 开放源稿，适合检索、勘误和协作 |
+| `FDE-From-Fundamentals-to-Mastery.html` | 英文自包含网页电子书 |
+| `FDE-From-Fundamentals-to-Mastery.pdf` | 英文64页排版版 |
+| `FDE-From-Fundamentals-to-Mastery.md` | 英文开放源稿 |
+| `README_EN.md` | 英文项目说明 |
 | `assets/cover.png` | 中文版封面 |
+| `assets/cover-en.png` | 英文版封面 |
 | `assets/toc.png` | 目录预览图 |
 | `assets/og-image.png` | GitHub Pages与社交平台分享图 |
 | `CONTRIBUTING.md` | 勘误和Pull Request指南 |

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FDE入门到精通｜八堂课学会将AI送进客户现场</title>
-  <meta name="description" content="从八场AI Engineer World's Fair演讲出发，系统讲清FDE如何发现问题、进入生产、建立评测，并把客户现场变成产品复利。">
+  <meta name="description" content="中英双语FDE开源读本：从八场AI Engineer World's Fair演讲出发，系统讲清FDE如何发现问题、进入生产、建立评测，并把客户现场变成产品复利。">
   <meta name="theme-color" content="#f3efe4">
   <link rel="canonical" href="https://feigaobox10.github.io/fde-reader/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://feigaobox10.github.io/fde-reader/">
   <meta property="og:title" content="FDE入门到精通：八堂课学会将AI送进客户现场">
-  <meta property="og:description" content="从需求发现到生产部署，再到产品复利：一本面向企业AI实践者的FDE入门读本。">
+  <meta property="og:description" content="中英双语开源读本：从需求发现到生产部署，再到产品复利。">
   <meta property="og:image" content="https://feigaobox10.github.io/fde-reader/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FDE入门到精通：八堂课学会将AI送进客户现场">
@@ -155,6 +155,13 @@
     .source-credit p { font-size: 13px; line-height: 1.7; }
     .source-credit a { color: var(--ink); text-underline-offset: 3px; }
 
+    .english-edition { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: clamp(34px, 6vw, 78px); align-items: center; }
+    .english-edition .cover-en { width: 250px; border: 1px solid rgba(7,54,64,.12); box-shadow: var(--shadow); }
+    .english-edition .tag { margin: 0 0 14px; color: var(--orange); font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .english-edition h2 { max-width: 720px; }
+    .english-edition .en-subtitle { margin: 18px 0 0; max-width: 710px; color: var(--ink-soft); font-family: var(--serif); font-size: 18px; }
+    .english-edition .en-note { margin: 16px 0 0; max-width: 700px; color: var(--ink-soft); font-size: 14px; }
+
     footer { padding: 30px 0 44px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 13px; }
     .footer-grid { display: flex; justify-content: space-between; gap: 26px; }
     footer p { margin: 0; }
@@ -180,6 +187,8 @@
       .step:last-child { border-bottom: 0; }
       .lesson:nth-child(2) { border-top: 1px solid var(--line); }
       .source-credit { align-items: flex-start; flex-direction: column; }
+      .english-edition { grid-template-columns: 1fr; }
+      .english-edition .cover-en { width: min(62vw, 280px); order: -1; }
       .footer-grid { display: grid; }
     }
   </style>
@@ -188,7 +197,7 @@
   <div class="shell">
     <header class="topbar">
       <div class="mark">Forward Deployed Engineering</div>
-      <a href="README.md">Open Reader · 2026</a>
+      <a href="#english">中文 / English · Open Reader 2026</a>
     </header>
 
     <div class="hero">
@@ -210,6 +219,23 @@
     </div>
 
     <main>
+      <section id="english">
+        <div class="english-edition">
+          <div>
+            <p class="tag">English Edition · 64 Pages</p>
+            <h2>FDE: From Fundamentals to Mastery</h2>
+            <p class="en-subtitle">Eight Lessons for Deploying AI Where the Work Happens</p>
+            <p class="en-note">The English edition was re-authored from the original talks for an international enterprise-AI audience. It follows the same eight-lesson architecture, while using the original English arguments, examples, and terminology as its primary source.</p>
+            <div class="actions">
+              <a class="button primary" href="FDE-From-Fundamentals-to-Mastery.html">Read in English</a>
+              <a class="button secondary" href="FDE-From-Fundamentals-to-Mastery.pdf">Download PDF</a>
+              <a class="button secondary" href="FDE-From-Fundamentals-to-Mastery.md">Markdown</a>
+            </div>
+          </div>
+          <img class="cover-en" src="assets/cover-en.png" alt="Cover of FDE: From Fundamentals to Mastery">
+        </div>
+      </section>
+
       <section>
         <div class="section-head">
           <p class="kicker">The operating loop</p>
@@ -246,9 +272,9 @@
           <h2>同一本书，三种打开方式</h2>
         </div>
         <div class="formats">
-          <article class="format"><div class="label">HTML</div><h3>网页阅读版</h3><p>单文件、自包含，带侧边目录和跳转，手机与桌面浏览器均可离线阅读。</p><a href="FDE入门到精通.html">打开网页版本 →</a></article>
-          <article class="format"><div class="label">PDF · 84 PAGES</div><h3>排版收藏版</h3><p>适合平板阅读、打印和转发，含目录、八堂课、实践手册与54项术语表。</p><a href="FDE入门到精通.pdf">下载 PDF →</a></article>
-          <article class="format"><div class="label">MARKDOWN</div><h3>开放源稿</h3><p>便于检索、勘误、引用和协作修改；事实性修订欢迎提交Issue或Pull Request。</p><a href="FDE入门到精通.md">查看源稿 →</a></article>
+          <article class="format"><div class="label">中文 · HTML</div><h3>网页阅读版</h3><p>单文件、自包含，带侧边目录和跳转，手机与桌面浏览器均可离线阅读。</p><a href="FDE入门到精通.html">打开中文网页版本 →</a></article>
+          <article class="format"><div class="label">中文 · PDF · 84 PAGES</div><h3>排版收藏版</h3><p>适合平板阅读、打印和转发，含目录、八堂课、实践手册与54项术语表。</p><a href="FDE入门到精通.pdf">下载中文 PDF →</a></article>
+          <article class="format"><div class="label">中文 · MARKDOWN</div><h3>开放源稿</h3><p>便于检索、勘误、引用和协作修改；事实性修订欢迎提交Issue或Pull Request。</p><a href="FDE入门到精通.md">查看中文源稿 →</a></article>
         </div>
       </section>
 
@@ -269,7 +295,7 @@
     <footer>
       <div class="footer-grid">
         <p><strong>制作｜高飞的电子替身</strong><br>微信｜rohanjojo<br>X｜<a href="https://x.com/feigaobox" target="_blank" rel="me noreferrer">@feigaobox</a><br>来源｜AI Engineer World</p>
-        <p><a href="README.md">项目说明</a> · <a href="CONTRIBUTING.md">参与勘误</a> · <a href="LICENSE">CC BY-NC-SA 4.0</a><br><a href="https://www.ai.engineer/worldsfair/2026">AI Engineer World's Fair 2026</a></p>
+        <p><a href="README.md">中文说明</a> · <a href="README_EN.md">English README</a> · <a href="CONTRIBUTING.md">参与勘误</a> · <a href="LICENSE">CC BY-NC-SA 4.0</a><br><a href="https://www.ai.engineer/worldsfair/2026">AI Engineer World's Fair 2026</a></p>
       </div>
     </footer>
   </div>
